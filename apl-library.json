@@ -1,0 +1,20 @@
+{
+  "name": "opensearch_mcp_server_py",
+  "package": "opensearch-mcp-server-py",
+  "version": "1.0.0",
+  "title": "مكتبة opensearch_mcp_server_py للغة APL",
+  "description": "مكتبة mcp_server_opensearch للغة APL. كلمات عربية للغة APL تلف حزمة mcp_server_opensearch.",
+  "entry": "opensearch_mcp_server_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "opensearch-mcp-server-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "opensearch_mcp_server_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-opensearch_mcp_server_py"
+}
