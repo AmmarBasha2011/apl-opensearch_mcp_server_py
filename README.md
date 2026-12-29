@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة opensearch_mcp_server_py للغة APL
 
 مكتبة mcp_server_opensearch للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mcp_server_opensearch`.
